@@ -1,4 +1,4 @@
-## 👋 Hi, I'm Marina. I also go by Mari.
+## Hi, I'm Marina. I also go by Mari.
 
 <!--
 **marifeller/marifeller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,8 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ### About me:
-- 🎓 M.S. 2027 + B.S. 2026 Computer Science Student @ Colorado School of Mines
-- 💼 Incoming Software Engineering Intern at Lockheed Martin
+- 🎓 M.S. 2027 Computer Science Student @ Colorado School of Mines
 - ✨ Interested in Systems Development and Homebrew Development
 ### Technologies I use:
 ![Static Badge](https://img.shields.io/badge/C-cornflowerblue?logo=C&logoColor=white)
