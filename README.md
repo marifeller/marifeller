@@ -16,7 +16,6 @@ Here are some ideas to get you started:
 -->
 ### About me:
 - 🎓 M.S. 2027 Computer Science Student @ Colorado School of Mines
-- ✨ Interested in Systems Development and Homebrew Development
 ### Technologies I use:
 ![Static Badge](https://img.shields.io/badge/C-cornflowerblue?logo=C&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/C%2B%2B-%2300599C?logo=C%2B%2B&logoColor=white)
@@ -40,3 +39,5 @@ Here are some ideas to get you started:
 ![Static Badge](https://img.shields.io/badge/XFCE-%232284F2?logo=xfce&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/Floorp-%235309E8?logo=floorp&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/Ghostty-%233551F3?logo=ghostty&logoColor=white)
+![Static Badge](https://img.shields.io/badge/Tailscale-%232E2D2D?logo=tailscale&logoColor=white)
+
